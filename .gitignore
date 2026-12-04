@@ -18,3 +18,7 @@
 .Ruserdata
 *.Rproj
 .DS_Store
+
+# except the shared clustering objects
+!data/ea_instruments_intersect.rda
+!data/gap_clusters_snps_sens.rda
