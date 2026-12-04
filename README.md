@@ -19,4 +19,4 @@ Using PheWAS-based clustering of Mendelian randomization instruments (PWC-MR), g
 
 ## Data
 
-`data/` holds the EA instruments and their gap-statistic cluster membership (the clustering used in the paper), ready to join into a cluster-labelled instrument set for MR. See [`data/README.md`](data/README.md).
+`data/` holds the EA instruments and their gap-statistic cluster membership (as applied in the paper). To use these in your own MR analyses, see [`data/README.md`](data/README.md).
