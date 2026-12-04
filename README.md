@@ -1,7 +1,7 @@
 ## Scripts
 Analysis scripts for *"The causal effect of education on mental health is largely driven by shared genetic liability"*.
 
-Using PheWAS-based clustering of Mendelian randomization instruments (PWC-MR), genetic instruments for educational attainment (EA4) are partitioned into clusters by their genetic associations across a range of pre-selected behavioural and health traits. Each cluster's causal effect on neuropsychiatric outcomes is estimated, with tests for effect heterogeneity, reverse causation, and applicability in within-sib datasets.
+Using PheWAS-based clustering of Mendelian randomization instruments (PWC-MR), genetic instruments for educational attainment (EA4) are partitioned into clusters by their genetic associations across 41 pre-selected behavioural and health traits (the cluster traits). Each cluster's causal effect on neuropsychiatric outcomes is estimated, with tests for effect heterogeneity, reverse causation, and applicability in within-sib datasets.
 
 ## Pipeline (run order)
 
