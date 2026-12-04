@@ -1,0 +1,20 @@
+# Data / results (not tracked — scripts only)
+*.rda
+*.RData
+*.Rdata
+*.rdata
+*.rds
+*.txt
+*.tsv
+*.csv
+*.xlsx
+*.png
+*.pdf
+
+# R session / project cruft
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+.DS_Store
