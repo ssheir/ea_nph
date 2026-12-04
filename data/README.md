@@ -3,15 +3,14 @@
 This directory contains two dataframes as used in the pipeline and can be used for your own MR analyses.
 
 - **`ea_instruments_intersect.rda`** — the genetic instruments for
-  educational attainment (EA4; Okbay et al. 2022): the SNPs shared between the EA4 GWAS and the
-  cluster-trait GWAS (genome-wide significant and LD-clumped), in TwoSampleMR exposure format
+  educational attainment (EA4; Okbay et al. 2022), selected from the SNPs shared between the EA4 GWAS and the
+  41 cluster-trait GWASs, in TwoSampleMR exposure format
   (`SNP`, `chr.exposure`, `pos.exposure`, alleles, `eaf.exposure`, `beta.exposure`, `se.exposure`,
   `pval.exposure`, `samplesize.exposure`).
 - **`gap_clusters_snps.rda`** — the cluster membership: a 7-element
   list of `"chr:pos"` SNP ids, one vector per cluster (sizes 42, 44, 45, 31, 40, 43, 24).
 
-`clusters_id_gs_sens` is the k-means solution chosen by the **gap statistic (7 clusters)** — the
-main clustering reported in the paper. It is produced in `33_clustering_all_indices.R`. EA4 instruments are clustered on the basis of their association with 41 cluster traits.
+`clusters_id_gs_sens` is the k-means solution chosen by the **gap statistic (7 clusters)**, as reported in the paper. It is produced in `33_clustering_all_indices.R`. EA4 instruments are clustered on the basis of their association with 41 cluster traits.
 
 ## Join for an MR-ready, cluster-labelled instrument set
 
