@@ -18,6 +18,3 @@
 .Ruserdata
 *.Rproj
 .DS_Store
-
-# except the shared clustered-instrument dataset
-!data/ea_instrument_clusters.tsv

@@ -19,7 +19,3 @@ PheWAS-based clustering of Mendelian randomization instruments (PWC-MR): genetic
 11. `39_ws_jackknife_difference.R` — within-sibship vs population comparison.
 
 File paths are placeholders — set `working_dir` / `data_dir` (and the LDSC paths in `1_ldsc.sh`) at the top of each script to your own locations.
-
-## Data
-
-`data/ea_instrument_clusters.tsv` — the 269 EA instruments with their gap-statistic cluster assignment, ready for clustered MR. See [`data/README.md`](data/README.md).
