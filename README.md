@@ -20,3 +20,12 @@ Using PheWAS-based clustering of Mendelian randomization instruments (PWC-MR), g
 ## Data
 
 `data/` holds the EA instruments and their gap-statistic cluster membership (as applied in the paper). To use these in your own MR analyses, see [`data/README.md`](data/README.md).
+
+## License
+
+Code in this repository is released under the [MIT License](LICENSE).
+
+The data objects in `data/` are derived from publicly available GWAS summary
+statistics (EA4; Okbay et al. 2022, and the 41 cluster-trait GWAS). They are
+redistributed for research reuse, but the MIT licence covers only the code —
+please cite the original studies and observe their data-access terms.
