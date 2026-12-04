@@ -1,8 +1,7 @@
-# ea_nph
-
+## Scripts
 Analysis scripts for *"The causal effect of education on mental health is largely driven by shared genetic liability"*.
 
-PheWAS-based clustering of Mendelian randomization instruments (PWC-MR): genetic instruments for educational attainment (EA) are partitioned into clusters by their genetic associations across behavioural and health traits, and each cluster's causal effect on neuropsychiatric outcomes is estimated to test for effect heterogeneity (shared genetic liability / horizontal pleiotropy).
+Using PheWAS-based clustering of Mendelian randomization instruments (PWC-MR), genetic instruments for educational attainment (EA4) are partitioned into clusters by their genetic associations across a range of pre-selected behavioural and health traits. Each cluster's causal effect on neuropsychiatric outcomes is estimated, with tests for effect heterogeneity, reverse causation, and applicability in within-sib datasets.
 
 ## Pipeline (run order)
 
@@ -17,8 +16,6 @@ PheWAS-based clustering of Mendelian randomization instruments (PWC-MR): genetic
 9. `34_pwc_mr_all_indices.R` — per-cluster PWC-MR and univariate MR.
 10. `38_steiger_filtering.R` — Steiger filtering and jackknife sensitivity analyses.
 11. `39_ws_jackknife_difference.R` — within-sibship vs population comparison.
-
-File paths are placeholders — set `working_dir` / `data_dir` (and the LDSC paths in `1_ldsc.sh`) at the top of each script to your own locations.
 
 ## Data
 
