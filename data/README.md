@@ -10,14 +10,14 @@ This directory contains two dataframes as used in the pipeline and can be used f
 - **`gap_clusters_snps.rda`** — the cluster membership: a 7-element
   list of `"chr:pos"` SNP ids, one vector per cluster (sizes 42, 44, 45, 31, 40, 43, 24).
 
-`clusters_id_gs_sens` is the k-means solution chosen by the **gap statistic (7 clusters)**, as reported in the paper. It is produced in `33_clustering_all_indices.R`. EA4 instruments are clustered on the basis of their association with 41 cluster traits.
+`clusters_id_gs_sens` is the k-means solution chosen by the **gap statistic (7 clusters)**, as reported in the paper. It is produced in `7_clustering_all_indices.R`. EA4 instruments are clustered on the basis of their association with 41 cluster traits.
 
 ## Join for an MR-ready, cluster-labelled instrument set
 
-Join the instruments to the cluster membership as in `26_harmonise_snps_sens.R` (lines 23–31):
+Join the instruments to the cluster membership as in `8_harmonise_snps_sens.R` (lines 23–31):
 filter `ea_instruments_intersect` to each cluster's `"chr:pos"` ids and attach a `cluster` label.
 This yields a TwoSampleMR exposure data frame with a `cluster` column — harmonise against any
-outcome GWAS with `harmonise_data()` and run MR per cluster (see `26` and `34`).
+outcome GWAS with `harmonise_data()` and run MR per cluster (see `8_harmonise_snps_sens.R` and `9_pwc_mr_all_indices.R`).
 
 ```r
 load("ea_instruments_intersect.rda")

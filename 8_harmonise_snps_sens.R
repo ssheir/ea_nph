@@ -40,7 +40,7 @@ outcome_files <- c(
   # Neuropsychiatric outcomes
   "adhd_demontis_2023_2smr.txt",
   "alzheimers_ead_2026_grch37.txt",        # 2026 EAD consensus AD (primary `alz` downstream)
-  "alzheimers_bellenguez_2022_grch37.txt", # old Bellenguez AD, relabelled `alz_gwax` in script 34
+  "alzheimers_bellenguez_2022_grch37.txt", # old Bellenguez AD, relabelled `alz_gwax` in script 9
   "anorexia_watson_2019_2smr.txt",
   "anxiety_li_2024_2smr.txt",
   "asd_grove_2019_2smr.txt",
