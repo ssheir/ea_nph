@@ -3,8 +3,6 @@ Analysis scripts for *"The causal effect of education on mental health is largel
 
 Using PheWAS-based clustering of Mendelian randomization instruments (PWC-MR), genetic instruments for educational attainment (EA4) are partitioned into clusters by their genetic associations across 41 pre-selected behavioural and health traits (the cluster traits). Each cluster's causal effect on neuropsychiatric outcomes is estimated, with tests for effect heterogeneity, reverse causation, and applicability in within-sib datasets.
 
-## Scripts
-
 1. `1_ldsc.sh` — LDSC SNP heritability and genetic correlations with EA.
 2. `2_qc_2smr.R` — QC/format exposure and outcome GWAS to TwoSampleMR format.
 3. `3_liftover.R` — build harmonisation to GRCh37 (MungeSumstats).
